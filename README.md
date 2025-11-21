@@ -23,7 +23,7 @@ Perfect for developers who need a quick and simple JSON utility tool.
 
 ## 🚀 Live Demo
 
-🔗 **https://json-cleaner-ten.vercel.app**
+🔗 **https://json-cleaner-omega.vercel.app**
 
 ---
 
