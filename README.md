@@ -1,6 +1,8 @@
 # 🧹 JSON Cleaner  
 Clean, Format, Minify & Validate JSON Instantly
 
+![Open Graph](public/og-image.png)
+
 A fast, modern, and developer-friendly tool for working with JSON.  
 Built with **Next.js 14**, **React 19**, and **Tailwind CSS**, featuring a clean UI and powerful actions including:
 
